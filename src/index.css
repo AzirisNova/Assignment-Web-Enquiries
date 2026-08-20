@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f5f7f8;
+  --color-surface: #ffffff;
+  --color-border: #e1e5ea;
+  --color-ink: #16233b;
+  --color-body: #3c4452;
+  --color-muted: #6b7280;
+  --color-accent: #1f6f78;
+  --color-accent-dark: #17565d;
+  --color-focus: #b45309;
+
+  --color-new-bg: #fdecd8;
+  --color-new-fg: #8a3b12;
+  --color-progress-bg: #e3ecfb;
+  --color-progress-fg: #1e4b8f;
+  --color-resolved-bg: #e1f3e6;
+  --color-resolved-fg: #1b6b3c;
+  --color-cancelled-bg: #f1e3e6;
+  --color-cancelled-fg: #7a1f2b;
+
+  --font-body: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-data: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+body {
+  margin: 0;
+}
