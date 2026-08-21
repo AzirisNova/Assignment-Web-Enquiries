@@ -6,7 +6,7 @@ const ALLOWED_STATUSES: EnquiryStatus[] = ["New", "In progress", "Resolved", "Ca
 function validateStatus(status: StatusFilter): void {
     if (status === "All") return;
     if (!ALLOWED_STATUSES.includes(status)) {
-        throw new Error(`"${status}" is not a valid enquiry status. Choose New, In progress or Resolved.`);
+        throw new Error(`"${status}" is not a valid enquiry status. Choose New, In progress, Resolved or Cancelled.`);
     }
 }
 
